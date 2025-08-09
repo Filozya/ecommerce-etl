@@ -1,0 +1,1459 @@
+[ 2025-07-26   17:35:21]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:35:21]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   17:37:43]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:37:44]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   17:38:52]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:38:53]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   17:40:15]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:40:16]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   17:40:58]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:40:58]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   17:41:46]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:41:47]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   17:44:51]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:44:51]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   17:51:26]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:51:27]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   17:55:50]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:55:51]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   17:59:17]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   17:59:18]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   18:08:12]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   18:08:13]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   19:31:04]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   19:31:04]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   19:32:02]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   19:32:03]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   19:54:53]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-26   19:54:56]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-26   19:54:57]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-26   19:54:57]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-26   19:54:57]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-26   19:54:58]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-26   19:54:58]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-26   19:54:58]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-26   19:54:58]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-26   19:54:59]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-26   19:54:59]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-26   19:54:59]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-26   19:54:59]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-26   19:54:59]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-26   19:54:59]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-26   19:54:59]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-26   19:54:59]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-26   19:54:59]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-26   19:54:59]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-26   19:54:59]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-26   19:54:59]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   02:46:37]  ⚠️ Saved 2 duplicates rows from 'test_data' to error table at 'error_tables\test_data_duplicates_error_table.csv'           
+[ 2025-07-27   02:46:37]  ⚠️ Saved 1 nulls rows from 'test_data' to error table at 'error_tables\test_data_nulls_error_table.csv'           
+[ 2025-07-27   03:13:20]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   03:13:23]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   03:13:23]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   03:13:23]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   03:13:23]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   03:13:24]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   03:13:24]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   03:13:24]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   03:13:24]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   03:13:24]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   03:13:24]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   03:13:24]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   03:13:24]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   03:13:24]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   03:13:24]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   03:13:24]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   03:13:24]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   03:13:25]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   03:13:25]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   03:13:25]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   03:13:25]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   07:50:44]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   07:50:47]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   07:50:47]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   07:50:48]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   07:50:48]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   07:50:48]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   07:50:48]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   07:50:49]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   07:50:49]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   07:50:49]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   07:50:49]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   07:50:49]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   07:50:49]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   07:50:50]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   07:50:50]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   07:50:50]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   07:50:50]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   07:50:50]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   07:50:50]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   07:50:50]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   07:50:50]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   07:50:50]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   07:50:50]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   07:50:50]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   07:50:50]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   07:50:50]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   07:50:52]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   07:50:53]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   07:50:53]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   07:50:53]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   07:50:53]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   07:50:53]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   07:50:53]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   07:50:53]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   07:50:53]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   07:50:53]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   07:50:53]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   07:50:53]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   07:50:53]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   07:50:53]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   07:50:53]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   07:50:53]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   07:50:53]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   07:50:53]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   07:50:53]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   07:50:53]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   07:50:53]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   07:50:53]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   07:52:28]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   07:52:31]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   07:52:32]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   07:52:32]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   07:52:32]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   07:52:32]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   07:52:33]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   07:52:33]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   07:52:33]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   07:52:34]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   07:52:34]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   07:52:34]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   07:52:34]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   07:52:34]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   07:52:34]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   07:52:34]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   07:52:34]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   07:52:34]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   07:52:34]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   07:52:34]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   07:52:34]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   07:52:34]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   07:52:34]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   07:52:34]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   07:52:34]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   07:52:34]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   07:52:36]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   07:52:37]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   07:52:37]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   07:52:37]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   07:52:37]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   07:52:37]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   07:52:37]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   07:52:37]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   07:52:37]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   07:52:37]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   07:52:37]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   07:52:37]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   07:52:37]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   07:52:37]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   07:52:37]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   07:52:37]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   07:52:37]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   07:52:37]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   07:52:37]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   07:52:37]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   07:52:37]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   07:52:37]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   12:47:11]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   12:47:15]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   12:47:16]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   12:47:16]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   12:47:16]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   12:47:17]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   12:47:17]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   12:47:18]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   12:47:18]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   12:47:18]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   12:47:18]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   12:47:18]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   12:47:18]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   12:47:18]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   12:47:18]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   12:47:18]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   12:47:18]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   12:47:18]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   12:47:18]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   12:47:18]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   12:47:18]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   12:47:19]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   12:47:19]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   12:47:19]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   12:47:19]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   12:47:19]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   12:47:21]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   12:47:22]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   12:47:22]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   12:47:22]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   12:47:22]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   12:47:22]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   12:47:22]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   12:47:22]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   12:47:22]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   12:47:22]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   12:47:22]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   12:47:22]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   12:47:22]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   12:47:22]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   12:47:22]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   12:47:22]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   12:47:22]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   12:47:22]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   12:47:22]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   12:47:22]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   12:47:22]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   12:47:22]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:03:35]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   13:03:38]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   13:03:39]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   13:03:39]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:03:39]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:03:40]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   13:03:40]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:03:41]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:03:41]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   13:03:41]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:03:41]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:03:41]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:03:41]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   13:03:41]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:03:41]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:03:41]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:03:41]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:03:41]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   13:03:41]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:03:41]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:03:41]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   13:03:42]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   13:03:42]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:03:42]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:03:42]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   13:03:42]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:03:44]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:03:44]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:03:44]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:03:44]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:03:44]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   13:03:44]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   13:03:44]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:03:44]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   13:03:44]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   13:03:44]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:03:44]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   13:03:45]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:03:45]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:03:45]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   13:03:45]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:03:45]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:03:45]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:03:45]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:03:45]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:03:45]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   13:03:45]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:03:45]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:33:41]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   13:33:45]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   13:33:45]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   13:33:45]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:33:45]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:33:46]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   13:33:46]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:33:47]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:33:47]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   13:33:47]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:33:47]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:33:47]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:33:47]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   13:33:48]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:33:48]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:33:48]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:33:48]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:33:48]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   13:33:48]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:33:48]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:33:48]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   13:33:48]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   13:33:48]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:33:48]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:33:48]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   13:33:48]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:33:50]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:33:51]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:33:51]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:33:51]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:33:51]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   13:33:51]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   13:33:51]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:33:51]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   13:33:51]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   13:33:51]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:33:51]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   13:33:51]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:33:51]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:33:51]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   13:33:51]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:33:51]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:33:51]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:33:51]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:33:51]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:33:51]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   13:33:51]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:33:51]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:37:35]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   13:37:38]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   13:37:39]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   13:37:39]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:37:39]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:37:40]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   13:37:40]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:37:41]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:37:41]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   13:37:41]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:37:41]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:37:41]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:37:41]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   13:37:41]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:37:41]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:37:41]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:37:41]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:37:41]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   13:37:41]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:37:41]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:37:41]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   13:37:41]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   13:37:41]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:37:41]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:37:41]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   13:37:42]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:37:44]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:37:44]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:37:44]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:37:44]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:37:44]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   13:37:44]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   13:37:44]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:37:44]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   13:37:44]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   13:37:44]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:37:44]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   13:37:44]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:37:44]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:37:44]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   13:37:44]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:37:44]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:37:44]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:37:44]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:37:44]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:37:44]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   13:37:44]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:37:44]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:49:38]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   13:49:40]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   13:49:41]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   13:49:41]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:49:41]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:49:41]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   13:49:41]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:49:42]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:49:42]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   13:49:42]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:49:42]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:49:42]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:49:42]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   13:49:42]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:49:42]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:49:42]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:49:42]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:49:42]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   13:49:42]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:49:42]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:49:42]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   13:49:42]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   13:49:42]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:49:43]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:49:43]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   13:49:43]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:49:44]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:49:44]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:49:44]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:49:44]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:49:44]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   13:49:44]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   13:49:44]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:49:44]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   13:49:44]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   13:49:44]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:49:44]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   13:49:44]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:49:44]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:49:44]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   13:49:44]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:49:44]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:49:44]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:49:45]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:49:45]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:49:45]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   13:49:45]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:49:45]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:52:45]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   13:52:48]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   13:52:48]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   13:52:48]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:52:48]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:52:49]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   13:52:49]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:52:50]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:52:50]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   13:52:50]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:52:50]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:52:50]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:52:50]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   13:52:50]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:52:50]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:52:50]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:52:50]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:52:50]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   13:52:50]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:52:50]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:52:50]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   13:52:50]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   13:52:50]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   13:52:50]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   13:52:50]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   13:52:50]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   13:52:52]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:52:52]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:52:52]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   13:52:52]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   13:52:52]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   13:52:52]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   13:52:52]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   13:52:52]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   13:52:52]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   13:52:52]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   13:52:52]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   13:52:52]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   13:52:52]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   13:52:52]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   13:52:52]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   13:52:52]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   13:52:52]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   13:52:52]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   13:52:53]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   13:52:53]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   13:52:53]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   13:52:53]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:01:14]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   14:01:17]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   14:01:17]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   14:01:17]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:01:17]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:01:18]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   14:01:18]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:01:18]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:01:18]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   14:01:19]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:01:19]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:01:19]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:01:19]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   14:01:19]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:01:19]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:01:19]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:01:19]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:01:19]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   14:01:19]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:01:19]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:01:19]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   14:01:19]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   14:01:19]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:01:19]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:01:19]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   14:01:19]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:01:21]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:01:21]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:01:21]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:01:21]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:01:21]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   14:01:21]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   14:01:21]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:01:21]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   14:01:21]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   14:01:21]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:01:21]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   14:01:21]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:01:21]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:01:21]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   14:01:21]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:01:21]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:01:21]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:01:21]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:01:21]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:01:21]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   14:01:21]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:01:21]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:10:53]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   14:10:55]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   14:10:56]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   14:10:56]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:10:56]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:10:56]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   14:10:57]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:10:57]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:10:57]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   14:10:57]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:10:57]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:10:57]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:10:57]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   14:10:57]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:10:58]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:10:58]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:10:58]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:10:58]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   14:10:58]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:10:58]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:10:58]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   14:10:58]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   14:10:58]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:10:58]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:10:58]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   14:10:58]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:10:59]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:11:00]  🗑️ Removed 411716 duplicate rows from olist_geolocation_dataset           
+[ 2025-07-27   14:11:00]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:11:00]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:11:00]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:11:00]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   14:11:00]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   14:11:00]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:11:00]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   14:11:00]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   14:11:00]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:11:00]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   14:11:00]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:11:00]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:11:00]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   14:11:00]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:11:00]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:11:00]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:11:00]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:11:00]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:11:00]  🗑️ Removed 5752 duplicate rows from olist_order_payments_dataset           
+[ 2025-07-27   14:11:00]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [1]           
+[ 2025-07-27   14:11:00]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:11:00]  ⚠️ Saved 19660 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:11:00]  🗑️ Removed 19660 duplicate rows from olist_order_reviews_dataset           
+[ 2025-07-27   14:14:18]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   14:14:20]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   14:14:21]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   14:14:21]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:14:21]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:14:21]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   14:14:21]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:14:22]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:14:22]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   14:14:22]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:14:22]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:14:22]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:14:22]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   14:14:22]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:14:22]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:14:22]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:14:22]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:14:22]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   14:14:22]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:14:22]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:14:22]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   14:14:23]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   14:14:23]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:14:23]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:14:23]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   14:14:23]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:14:24]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:14:24]  🗑️ Removed 411716 duplicate rows from olist_geolocation_dataset           
+[ 2025-07-27   14:14:24]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:14:24]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:14:24]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:14:24]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   14:14:24]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   14:14:24]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:14:24]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   14:14:24]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   14:14:24]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:14:24]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   14:14:24]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:14:24]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:14:24]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   14:14:24]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:14:24]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:14:24]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:14:24]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:14:24]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:14:24]  🗑️ Removed 5752 duplicate rows from olist_order_payments_dataset           
+[ 2025-07-27   14:14:24]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:14:24]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:14:24]  ⚠️ Saved 74 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:14:24]  🗑️ Removed 74 duplicate rows from olist_order_reviews_dataset           
+[ 2025-07-27   14:17:14]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   14:17:16]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   14:17:17]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   14:17:17]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:17:17]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:17:17]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   14:17:17]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:17:18]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:17:18]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   14:17:18]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:17:18]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:17:18]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:17:18]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   14:17:18]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:17:18]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:17:18]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:17:18]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:17:18]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   14:17:18]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:17:18]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:17:18]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   14:17:19]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   14:17:19]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:17:19]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:17:19]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   14:17:19]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:17:20]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:17:20]  🗑️ Removed 411716 duplicate rows from olist_geolocation_dataset           
+[ 2025-07-27   14:17:20]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:17:20]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:17:20]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:17:20]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   14:17:20]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   14:17:20]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:17:20]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   14:17:20]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   14:17:20]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:17:20]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   14:17:20]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:17:20]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:17:20]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   14:17:20]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:17:20]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:17:20]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:17:20]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:17:20]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:17:20]  🗑️ Removed 5752 duplicate rows from olist_order_payments_dataset           
+[ 2025-07-27   14:17:20]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   14:17:20]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:17:20]  ⚠️ Saved 1098 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:17:20]  🗑️ Removed 1098 duplicate rows from olist_order_reviews_dataset           
+[ 2025-07-27   14:27:22]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   14:27:25]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   14:27:25]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   14:27:25]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   14:27:25]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:27:25]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:27:26]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   14:27:26]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:27:26]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:27:26]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   14:27:27]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:27:27]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:27:27]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:27:27]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   14:27:27]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:27:27]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:27:27]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:27:27]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:27:27]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   14:27:27]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:27:27]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:27:27]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   14:56:26]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   14:56:29]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   14:56:29]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   14:56:29]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   14:56:29]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:56:29]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:56:30]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   14:56:30]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:56:30]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:56:30]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   14:56:31]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:56:31]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:56:31]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:56:31]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   14:56:31]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:56:31]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:56:31]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:56:31]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:56:31]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   14:56:31]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:56:31]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:56:31]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   14:56:31]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   14:56:31]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   14:56:31]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   14:56:31]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   14:56:31]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   14:56:33]  ⚠️ Saved 411716 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:56:33]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:56:33]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   14:56:33]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   14:56:33]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   14:56:33]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   14:56:33]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   14:56:33]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   14:56:33]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   14:56:33]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   14:56:33]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   14:56:33]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   14:56:33]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   14:56:33]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   14:56:33]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   14:56:33]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   14:56:33]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   14:56:33]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   14:56:33]  ⚠️ Saved 5752 duplicates rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   14:56:33]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   14:56:33]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   14:56:34]  ⚠️ Saved 1098 duplicates rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:01:00]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   15:01:02]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   15:01:03]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   15:01:03]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   15:01:03]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:01:03]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:01:04]  ⚠️ Saved 405215 duplicates rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:01:06]  🗑️ Removed 405215 duplicate rows from olist_geolocation_dataset           
+[ 2025-07-27   15:01:06]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:01:07]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:01:07]  ⚠️ Saved 2980 nulls rows from 'olist_orders_dataset' to error table at 'error_tables\olist_orders_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:01:07]  🗑️ Removed 2980 rows with nulls from olist_orders_dataset           
+[ 2025-07-27   15:01:07]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:01:07]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:01:07]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:01:07]  ⚠️ Saved 611 nulls rows from 'olist_products_dataset' to error table at 'error_tables\olist_products_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:01:07]  🗑️ Removed 611 rows with nulls from olist_products_dataset           
+[ 2025-07-27   15:01:07]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:01:07]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:01:07]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:01:07]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:01:07]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   15:01:07]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:01:07]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:01:08]  ⚠️ Saved 89385 nulls rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:01:08]  🗑️ Removed 89385 rows with nulls from olist_order_reviews_dataset           
+[ 2025-07-27   15:05:13]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   15:05:16]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   15:05:16]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   15:05:16]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   15:05:16]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:05:16]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:05:18]  ⚠️ Saved 405215 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:05:19]  🗑️ Removed 405215 duplicate rows from olist_geolocation_dataset           
+[ 2025-07-27   15:05:19]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:05:19]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:05:19]  ⚠️ Saved 2980 'nulls' rows from 'olist_orders_dataset' to error table at 'error_tables\olist_orders_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:05:19]  🗑️ Removed 2980 rows with nulls from olist_orders_dataset           
+[ 2025-07-27   15:05:20]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:05:20]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:05:20]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:05:20]  ⚠️ Saved 611 'nulls' rows from 'olist_products_dataset' to error table at 'error_tables\olist_products_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:05:20]  🗑️ Removed 611 rows with nulls from olist_products_dataset           
+[ 2025-07-27   15:05:20]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:05:20]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:05:20]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:05:20]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:05:20]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   15:05:20]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:05:20]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:05:20]  ⚠️ Saved 89385 'nulls' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:05:21]  🗑️ Removed 89385 rows with nulls from olist_order_reviews_dataset           
+[ 2025-07-27   15:08:58]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   15:09:00]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   15:09:01]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   15:09:01]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   15:09:01]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:09:01]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:09:02]  ⚠️ Saved 405215 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:09:03]  🗑️ Removed 405215 duplicate rows from olist_geolocation_dataset           
+[ 2025-07-27   15:09:03]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:09:04]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:09:04]  ⚠️ Saved 2980 'nulls' rows from 'olist_orders_dataset' to error table at 'error_tables\olist_orders_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:09:04]  🗑️ Removed 2980 rows with nulls from olist_orders_dataset           
+[ 2025-07-27   15:09:04]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:09:04]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:09:04]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:09:04]  ⚠️ Saved 611 'nulls' rows from 'olist_products_dataset' to error table at 'error_tables\olist_products_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:09:04]  🗑️ Removed 611 rows with nulls from olist_products_dataset           
+[ 2025-07-27   15:09:05]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:09:05]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:09:05]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:09:05]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:09:05]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   15:09:05]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:09:05]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:09:05]  ⚠️ Saved 89385 'nulls' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:09:05]  🗑️ Removed 89385 rows with nulls from olist_order_reviews_dataset           
+[ 2025-07-27   15:09:07]  ⚠️ Saved 411716 'pk_duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_pk_duplicates_error_table.csv'           
+[ 2025-07-27   15:09:08]  ⚠️ Saved 5752 'pk_duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_pk_duplicates_error_table.csv'           
+[ 2025-07-27   15:09:08]  ⚠️ Saved 1098 'pk_duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_pk_duplicates_error_table.csv'           
+[ 2025-07-27   15:12:16]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   15:12:18]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   15:12:19]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   15:12:19]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   15:12:19]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:12:19]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:12:20]  ⚠️ Saved 405215 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:12:21]  🗑️ Removed 405215 duplicate rows from olist_geolocation_dataset           
+[ 2025-07-27   15:12:21]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:12:22]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:12:22]  ⚠️ Saved 2980 'nulls' rows from 'olist_orders_dataset' to error table at 'error_tables\olist_orders_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:12:22]  🗑️ Removed 2980 rows with nulls from olist_orders_dataset           
+[ 2025-07-27   15:12:22]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:12:22]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:12:22]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:12:22]  ⚠️ Saved 611 'nulls' rows from 'olist_products_dataset' to error table at 'error_tables\olist_products_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:12:22]  🗑️ Removed 611 rows with nulls from olist_products_dataset           
+[ 2025-07-27   15:12:23]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:12:23]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:12:23]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:12:23]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:12:23]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   15:12:23]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:12:23]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:12:23]  ⚠️ Saved 89385 'nulls' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:12:23]  🗑️ Removed 89385 rows with nulls from olist_order_reviews_dataset           
+[ 2025-07-27   15:12:25]  ⚠️ Saved 411716 'pk_duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_pk_duplicates_error_table.csv'           
+[ 2025-07-27   15:12:26]  ⚠️ Saved 5752 'pk_duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_pk_duplicates_error_table.csv'           
+[ 2025-07-27   15:12:26]  ⚠️ Saved 1098 'pk_duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_pk_duplicates_error_table.csv'           
+[ 2025-07-27   15:24:56]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   15:24:58]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   15:24:59]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   15:24:59]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   15:24:59]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:24:59]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:24:59]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   15:24:59]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:25:00]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:25:00]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   15:25:00]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:25:00]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:25:00]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:25:00]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   15:25:00]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:25:00]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:25:00]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:25:00]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:25:00]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   15:25:00]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:25:00]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:25:00]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   15:25:00]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   15:25:00]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:25:00]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:25:00]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   15:25:00]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:25:02]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:25:02]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   15:25:02]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:25:02]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:25:02]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   15:25:02]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   15:25:02]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:25:02]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   15:25:02]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   15:25:02]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:25:02]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   15:25:02]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:25:02]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:25:02]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   15:25:02]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:25:02]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:25:02]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   15:25:02]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:25:02]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:25:02]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   15:25:02]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:25:02]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:27:28]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   15:27:30]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   15:27:30]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   15:27:30]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   15:27:30]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:27:30]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:27:31]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   15:27:31]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:27:31]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:27:31]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   15:27:31]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:27:31]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:27:32]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:27:32]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   15:27:32]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:27:32]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:27:32]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:27:32]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:27:32]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   15:27:32]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:27:32]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:27:32]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   15:27:32]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   15:27:32]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:27:32]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:27:32]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   15:27:32]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:27:33]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:27:34]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   15:27:34]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:27:34]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:27:34]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   15:27:34]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   15:27:34]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:27:34]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   15:27:34]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   15:27:34]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:27:34]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   15:27:34]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:27:34]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:27:34]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   15:27:34]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:27:34]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:27:34]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   15:27:34]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:27:34]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:27:34]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   15:27:34]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:27:34]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:31:20]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   15:31:22]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   15:31:23]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   15:31:23]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   15:31:23]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:31:23]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:31:24]  ⚠️ Saved 405215 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:31:25]  🗑️ Removed 405215 duplicate rows from olist_geolocation_dataset           
+[ 2025-07-27   15:31:26]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:31:26]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:31:26]  ⚠️ Saved 2980 'nulls' rows from 'olist_orders_dataset' to error table at 'error_tables\olist_orders_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:31:26]  🗑️ Removed 2980 rows with nulls from olist_orders_dataset           
+[ 2025-07-27   15:31:26]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:31:26]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:31:27]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:31:27]  ⚠️ Saved 611 'nulls' rows from 'olist_products_dataset' to error table at 'error_tables\olist_products_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:31:27]  🗑️ Removed 611 rows with nulls from olist_products_dataset           
+[ 2025-07-27   15:31:27]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:31:27]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:31:27]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:31:27]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:31:27]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   15:31:27]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:31:27]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:31:27]  ⚠️ Saved 89385 'nulls' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_nulls_error_table.csv'           
+[ 2025-07-27   15:31:27]  🗑️ Removed 89385 rows with nulls from olist_order_reviews_dataset           
+[ 2025-07-27   15:31:29]  ⚠️ Saved 411716 'pk_duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_pk_duplicates_error_table.csv'           
+[ 2025-07-27   15:31:30]  ⚠️ Saved 5752 'pk_duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_pk_duplicates_error_table.csv'           
+[ 2025-07-27   15:31:30]  ⚠️ Saved 1098 'pk_duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_pk_duplicates_error_table.csv'           
+[ 2025-07-27   15:59:22]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   15:59:24]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   15:59:25]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   15:59:25]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   15:59:25]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:59:25]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:59:25]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   15:59:25]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:59:26]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:59:26]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   15:59:26]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:59:26]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:59:26]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:59:26]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   15:59:26]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:59:26]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:59:26]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:59:26]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:59:26]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   15:59:26]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:59:26]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:59:26]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   15:59:27]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   15:59:27]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   15:59:27]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   15:59:27]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   15:59:27]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   15:59:28]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:59:28]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   15:59:28]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   15:59:28]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   15:59:28]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   15:59:28]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   15:59:28]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   15:59:28]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   15:59:28]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   15:59:28]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   15:59:28]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   15:59:28]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   15:59:28]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   15:59:28]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   15:59:28]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   15:59:28]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   15:59:28]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   15:59:28]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   15:59:28]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   15:59:28]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   15:59:28]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   15:59:28]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:02:30]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   16:02:32]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   16:02:32]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   16:02:32]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   16:02:32]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   16:02:32]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   16:02:33]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   16:02:33]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   16:02:34]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   16:02:34]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   16:02:34]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   16:02:34]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   16:02:34]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   16:02:34]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   16:02:34]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   16:02:34]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   16:02:34]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   16:02:34]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   16:02:34]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   16:02:34]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   16:02:34]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   16:02:34]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   16:02:34]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   16:02:34]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   16:02:34]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   16:02:34]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   16:02:34]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   16:02:36]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:02:36]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   16:02:36]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   16:02:36]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   16:02:36]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   16:02:36]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   16:02:36]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   16:02:36]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   16:02:36]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   16:02:36]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   16:02:36]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   16:02:36]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   16:02:36]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   16:02:36]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   16:02:36]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   16:02:36]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   16:02:36]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   16:02:36]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   16:02:36]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:02:36]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   16:02:36]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   16:02:36]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:43:05]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   16:43:08]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   16:43:09]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   16:43:09]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   16:43:09]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   16:43:09]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   16:43:10]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   16:43:10]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   16:43:10]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   16:43:10]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   16:43:11]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   16:43:11]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   16:43:11]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   16:43:11]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   16:43:11]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   16:43:11]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   16:43:11]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   16:43:11]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   16:43:11]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   16:43:11]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   16:43:11]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   16:43:11]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   16:43:11]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   16:43:11]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   16:43:11]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   16:43:11]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   16:43:11]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   16:43:13]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:43:14]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   16:43:14]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   16:43:14]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   16:43:14]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   16:43:14]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   16:43:14]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   16:43:14]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   16:43:14]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   16:43:14]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   16:43:14]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   16:43:14]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   16:43:14]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   16:43:14]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   16:43:14]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   16:43:14]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   16:43:14]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   16:43:14]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   16:43:14]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:43:14]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   16:43:14]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   16:43:14]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:55:02]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   16:55:05]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   16:55:05]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   16:55:05]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   16:55:05]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   16:55:05]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   16:55:06]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   16:55:06]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   16:55:07]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   16:55:07]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   16:55:07]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   16:55:07]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   16:55:07]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   16:55:07]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   16:55:07]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   16:55:07]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   16:55:07]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   16:55:07]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   16:55:07]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   16:55:07]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   16:55:07]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   16:55:07]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   16:55:08]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   16:55:08]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   16:55:08]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   16:55:08]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   16:55:08]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   16:55:10]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:55:10]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   16:55:10]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   16:55:10]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   16:55:10]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   16:55:10]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   16:55:10]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   16:55:10]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   16:55:10]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   16:55:10]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   16:55:10]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   16:55:10]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   16:55:10]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   16:55:10]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   16:55:10]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   16:55:10]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   16:55:10]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   16:55:10]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   16:55:10]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:55:10]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   16:55:10]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   16:55:10]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:58:27]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   16:58:30]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   16:58:31]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   16:58:31]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   16:58:31]  ✅ No duplicates found in Book1.           
+[ 2025-07-27   16:58:31]  ✅ No null values found in Book1.           
+[ 2025-07-27   16:58:31]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   16:58:31]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   16:58:31]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   16:58:32]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   16:58:32]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   16:58:32]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   16:58:33]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   16:58:33]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   16:58:33]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   16:58:33]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   16:58:33]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   16:58:33]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   16:58:33]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   16:58:33]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   16:58:33]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   16:58:33]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   16:58:33]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   16:58:33]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   16:58:33]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   16:58:33]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   16:58:33]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   16:58:33]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   16:58:33]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   16:58:35]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:58:36]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   16:58:36]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   16:58:36]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   16:58:36]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   16:58:36]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   16:58:36]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   16:58:36]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   16:58:36]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   16:58:36]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   16:58:36]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   16:58:36]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   16:58:36]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   16:58:36]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   16:58:36]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   16:58:36]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   16:58:36]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   16:58:36]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   16:58:36]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   16:58:36]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   16:58:36]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   16:58:36]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:05:29]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   17:05:32]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   17:05:33]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   17:05:33]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   17:05:33]  ✅ No duplicates found in Book1.           
+[ 2025-07-27   17:05:33]  ✅ No null values found in Book1.           
+[ 2025-07-27   17:05:33]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:05:33]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:05:33]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   17:05:34]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:05:34]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:05:34]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   17:05:35]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:05:35]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:05:35]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:05:35]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   17:05:35]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:05:35]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:05:35]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:05:35]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:05:35]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   17:05:35]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:05:35]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:05:35]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   17:05:35]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   17:05:35]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:05:35]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:05:35]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   17:05:35]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:05:37]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:05:38]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:05:38]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:05:38]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:05:38]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   17:05:38]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   17:05:38]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:05:38]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   17:05:38]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   17:05:38]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:05:38]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   17:05:38]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:05:38]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:05:38]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   17:05:38]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:05:38]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:05:38]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:05:38]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:05:38]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:05:38]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   17:05:38]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:05:38]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:06:25]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   17:06:28]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   17:06:28]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   17:06:28]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   17:06:28]  ✅ No duplicates found in Book1.           
+[ 2025-07-27   17:06:28]  ✅ No null values found in Book1.           
+[ 2025-07-27   17:06:29]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:06:29]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:06:29]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   17:06:29]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:06:30]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:06:30]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   17:06:30]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:06:30]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:06:30]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:06:30]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   17:06:30]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:06:30]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:06:30]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:06:30]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:06:30]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   17:06:31]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:06:31]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:06:31]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   17:06:31]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   17:06:31]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:06:31]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:06:31]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   17:06:31]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:06:33]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:06:33]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:06:33]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:06:33]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:06:33]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   17:06:33]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   17:06:33]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:06:33]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   17:06:33]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   17:06:33]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:06:33]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   17:06:33]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:06:33]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:06:33]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   17:06:33]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:06:33]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:06:33]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:06:33]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:06:33]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:06:34]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   17:06:34]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:06:34]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:11:25]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   17:11:28]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   17:11:28]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   17:11:28]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   17:11:29]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:11:29]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:11:29]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   17:11:29]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:11:30]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:11:30]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   17:11:30]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:11:30]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:11:30]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:11:30]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   17:11:30]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:11:30]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:11:30]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:11:30]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:11:31]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   17:11:31]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:11:31]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:11:31]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   17:11:31]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   17:11:31]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:11:31]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:11:31]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   17:11:31]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:11:33]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:11:33]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:11:33]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:11:33]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:11:33]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   17:11:33]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   17:11:33]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:11:33]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   17:11:33]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   17:11:33]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:11:33]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   17:11:33]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:11:33]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:11:33]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   17:11:33]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:11:33]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:11:33]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:11:33]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:11:34]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:11:34]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   17:11:34]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:11:34]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:12:07]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   17:12:10]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   17:12:11]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   17:12:11]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   17:12:11]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:12:11]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:12:11]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   17:12:11]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:12:12]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:12:12]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   17:12:12]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:12:12]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:12:12]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:12:12]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   17:12:12]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:12:12]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:12:12]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:12:12]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:12:13]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   17:12:13]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:12:13]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:12:13]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   17:12:13]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   17:12:13]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:12:13]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:12:13]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   17:12:13]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:12:15]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:12:15]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:12:15]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:12:15]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:12:15]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   17:12:15]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   17:12:15]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:12:15]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   17:12:15]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   17:12:15]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:12:15]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   17:12:15]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:12:15]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:12:15]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   17:12:15]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:12:15]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:12:15]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:12:15]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:12:15]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:12:15]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   17:12:15]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:12:16]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:17:47]  ZIP codes in column 'customer_zip_code_prefix' normalized — 99441 records padded with leading 0.           
+[ 2025-07-27   17:17:50]  Cleaned city names in column 'geolocation_city' — 399 values corrected.           
+[ 2025-07-27   17:17:50]  ZIP codes in column 'geolocation_zip_code_prefix' normalized — 1000163 records padded with leading 0.           
+[ 2025-07-27   17:17:50]  ZIP codes in column 'seller_zip_code_prefix' normalized — 3095 records padded with leading 0.           
+[ 2025-07-27   17:17:50]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:17:50]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:17:51]  ⚠️ Found 405215 full-row duplicate entries in olist_geolocation_dataset.           
+[ 2025-07-27   17:17:51]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:17:52]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:17:52]  ⚠️ Found 2980 rows with nulls in olist_orders_dataset (any column).           
+[ 2025-07-27   17:17:52]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:17:52]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:17:53]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:17:53]  ⚠️ Found 611 rows with nulls in olist_products_dataset (any column).           
+[ 2025-07-27   17:17:53]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:17:53]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:17:53]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:17:53]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:17:53]  ✅ No duplicates found in olist_order_payments_dataset.           
+[ 2025-07-27   17:17:53]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:17:53]  ✅ No duplicates found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:17:53]  ⚠️ Found 89385 rows with nulls in olist_order_reviews_dataset (any column).           
+[ 2025-07-27   17:17:53]  🔍 Checking primary key on 'olist_customers_dataset' with column index(es): 0           
+[ 2025-07-27   17:17:53]  ✅ No null values found in olist_customers_dataset.           
+[ 2025-07-27   17:17:53]  ✅ No duplicates found in olist_customers_dataset.           
+[ 2025-07-27   17:17:53]  🔍 Checking primary key on 'olist_geolocation_dataset' with column index(es): [0, 1, 2]           
+[ 2025-07-27   17:17:53]  ✅ No null values found in olist_geolocation_dataset.           
+[ 2025-07-27   17:17:56]  ⚠️ Saved 411716 'duplicates' rows from 'olist_geolocation_dataset' to error table at 'error_tables\olist_geolocation_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:17:56]  🔍 Checking primary key on 'olist_order_items_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:17:56]  ✅ No null values found in olist_order_items_dataset.           
+[ 2025-07-27   17:17:56]  ✅ No duplicates found in olist_order_items_dataset.           
+[ 2025-07-27   17:17:56]  🔍 Checking primary key on 'olist_orders_dataset' with column index(es): [0]           
+[ 2025-07-27   17:17:56]  ✅ No null values found in olist_orders_dataset.           
+[ 2025-07-27   17:17:56]  ✅ No duplicates found in olist_orders_dataset.           
+[ 2025-07-27   17:17:56]  🔍 Checking primary key on 'olist_products_dataset' with column index(es): [0]           
+[ 2025-07-27   17:17:56]  ✅ No null values found in olist_products_dataset.           
+[ 2025-07-27   17:17:56]  ✅ No duplicates found in olist_products_dataset.           
+[ 2025-07-27   17:17:56]  🔍 Checking primary key on 'olist_sellers_dataset' with column index(es): [0]           
+[ 2025-07-27   17:17:56]  ✅ No null values found in olist_sellers_dataset.           
+[ 2025-07-27   17:17:56]  ✅ No duplicates found in olist_sellers_dataset.           
+[ 2025-07-27   17:17:56]  🔍 Checking primary key on 'product_category_name_translation' with column index(es): [0]           
+[ 2025-07-27   17:17:56]  ✅ No null values found in product_category_name_translation.           
+[ 2025-07-27   17:17:56]  ✅ No duplicates found in product_category_name_translation.           
+[ 2025-07-27   17:17:56]  🔍 Checking primary key on 'olist_order_payments_dataset' with column index(es): [0, 1]           
+[ 2025-07-27   17:17:56]  ✅ No null values found in olist_order_payments_dataset.           
+[ 2025-07-27   17:17:56]  ⚠️ Saved 5752 'duplicates' rows from 'olist_order_payments_dataset' to error table at 'error_tables\olist_order_payments_dataset_duplicates_error_table.csv'           
+[ 2025-07-27   17:17:56]  🔍 Checking primary key on 'olist_order_reviews_dataset' with column index(es): [0]           
+[ 2025-07-27   17:17:56]  ✅ No null values found in olist_order_reviews_dataset.           
+[ 2025-07-27   17:17:56]  ⚠️ Saved 1098 'duplicates' rows from 'olist_order_reviews_dataset' to error table at 'error_tables\olist_order_reviews_dataset_duplicates_error_table.csv'           

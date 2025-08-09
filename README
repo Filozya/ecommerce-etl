@@ -1,0 +1,19 @@
+# 📦 Olist ETL Pipeline
+
+This repository contains a complete ETL (Extract, Transform, Load) pipeline for processing the [Olist e-commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). The pipeline is implemented in Python and supports loading data from local CSV files and an API. It performs essential transformations, validations, and loads the processed data into a SQL Server database.
+
+---
+
+## 🚀 Features
+
+- 🔄 Extract data from local CSV files and REST API.
+- 🧹 Clean and normalize ZIP codes and city names.
+- 🔍 Validate for duplicates, nulls, and primary key integrity.
+- 🔁 Implements **Slowly Changing Dimension (SCD Type 2)** for product updates.
+- 🗃️ Supports **soft deletes** for the sellers table using `is_deleted` flags.
+- 🧾 Automatically logs ETL steps and errors.
+
+---
+
+## 📁 Directory Structure
+
